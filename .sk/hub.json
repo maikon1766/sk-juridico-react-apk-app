@@ -1,0 +1,17 @@
+{
+  "titulo": "SK-Juridico-React-APK",
+  "arquivo": "hub.html",
+  "itens": [
+    {
+      "path": "index.html",
+      "nome": "SK Jurídico React 14/12-B",
+      "desc": "",
+      "on": true,
+      "icone": "icons/icon-192.png"
+    }
+  ],
+  "sub": "",
+  "logo": "",
+  "tema": "dourado",
+  "links": []
+}
